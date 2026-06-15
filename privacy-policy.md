@@ -20,7 +20,7 @@ gerçekleşir.
 |---|---|
 | **Veri Sorumlusu** | Turkuaz Yazılım |
 | **Uygulama** | BT Belge Yönetimi |
-| **İletişim (gizlilik talepleri)** | `[KURUMSAL E-POSTA ADRESİ]` |
+| **İletişim (gizlilik talepleri)** | `kadir.ince@turkuazyazilim.com.tr` |
 
 Gizlilikle ilgili her türlü soru, talep veya veri silme isteği için yukarıdaki
 e-posta adresinden bize ulaşabilirsiniz.
@@ -151,6 +151,6 @@ yayınlanır ve "Son güncelleme" tarihi değiştirilir.
 
 ## 11. İletişim
 
-Sorularınız için: `[KURUMSAL E-POSTA ADRESİ]`
+Sorularınız için: `kadir.ince@turkuazyazilim.com.tr`
 
 © 2026 Turkuaz Yazılım. Tüm hakları saklıdır.
